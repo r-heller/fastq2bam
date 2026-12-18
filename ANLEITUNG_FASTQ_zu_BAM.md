@@ -9,7 +9,7 @@ zusammenpassen.
 
 R ab 4.1 und eine dazu passende Bioconductor-Version. Lokal geprüft wurden R
 4.6.1, ShortRead 1.70.0, Rsamtools 2.28.0 und Rsubread 2.26.0 auf macOS ARM64.
-Die vollständigen tatsächlich geladenen Versionen stehen im Laufprotokoll.
+Das Laufprotokoll dokumentiert die Versionen aller tatsächlich geladenen Pakete.
 
 ```r
 install.packages(c("BiocManager", "data.table", "ggplot2", "R.utils"))
@@ -66,8 +66,8 @@ Zähltabelle als Punkte dar; Zyklus, Qualität und Häufigkeit bleiben unveränd
 Der Workflow prüft die PDFs zusätzlich auf diese gerenderte Fehlermeldung.
 FastQC-Modulergebnisse sind getrennt vom Exit-Code zu lesen: Das kleine
 synthetische Beispiel enthält Inhaltswarnungen und einen fehlgeschlagenen
-Basenzusammensetzungstest. Erfolgreiche Verarbeitung bedeutet keinen vollständigen
-Qualitätsnachweis.
+Basenzusammensetzungstest. Die erfolgreiche Verarbeitung allein stellt keinen vollständigen
+Qualitätsnachweis dar.
 
 ## Eigene Daten verwenden
 
